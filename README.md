@@ -3,7 +3,8 @@
 **Computer Science student · Future Software Engineer**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="200" alt="dog" src="https://github.com/user-attachments/assets/7b9a9458-16fd-47ce-aa10-e765a8b9f646" />
+
 
 ## About me
 
