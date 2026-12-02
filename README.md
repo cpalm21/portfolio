@@ -27,6 +27,7 @@ I study Computer Science. I enjoy exercising. I hope to one day be a Software En
 
 <!-- Mission 2: this link works once you create projects/project-1.md -->
 - [My first project](projects/project-1.md)
+- [My second project](projects/project-2.md)
 
 ## Contact
 
