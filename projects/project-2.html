@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can a Team of Trees Beat One Tree? · Christian Palmer</title>
+<style>
+  :root{
+    --navy:#1f3a5f;
+    --navy-dark:#162a45;
+    --teal:#2a7f8a;
+    --teal-soft:#e6f3f4;
+    --ink:#1e2733;
+    --muted:#5b6878;
+    --line:#dfe5ec;
+    --bg:#f6f8fa;
+    --card:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}
+  a{color:var(--teal)}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+
+  /* Header */
+  header{background:linear-gradient(135deg,var(--navy-dark),var(--navy));color:#fff;padding:28px 0 48px}
+  .back{display:inline-block;color:#fff;text-decoration:none;font-size:.9rem;padding:6px 12px;border:1px solid rgba(255,255,255,.35);border-radius:999px;margin-bottom:28px}
+  .back:hover{background:rgba(255,255,255,.12)}
+  .kicker{margin:0 0 6px;font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#a9c9d0}
+  header h1{margin:0 0 8px;font-size:2.4rem;letter-spacing:-.02em;line-height:1.15}
+  header p{margin:0;font-size:1.1rem;color:#d6e2ef}
+
+  /* Cards */
+  main{padding:40px 0 20px}
+  .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--teal);border-radius:var(--radius);padding:20px 22px}
+  .card.wide{grid-column:1/-1}
+  .card h2{margin:0 0 8px;color:var(--navy);font-size:1.15rem}
+  .card h2::after{content:"";display:block;width:36px;height:3px;background:var(--teal);border-radius:3px;margin-top:6px}
+  .card p{margin:0}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+  .tag{background:var(--teal-soft);color:var(--navy);border:1px solid #c7e3e6;border-radius:999px;padding:5px 12px;font-size:.9rem;font-weight:600}
+
+  .bottom{margin:28px 0 0}
+  .bottom a{display:inline-block;background:var(--navy);color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:700}
+  .bottom a:hover{background:var(--teal)}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:28px 0 40px}
+
+  @media (max-width:640px){
+    header{padding:22px 0 36px}
+    header h1{font-size:1.8rem}
+    .grid{grid-template-columns:1fr}
+    .card{padding:18px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="back" href="../index.html">← Back to my portfolio</a>
+    <p class="kicker">Project</p>
+    <h1>Can a Team of Trees Beat One Tree?</h1>
+    <p>Can we predict customer churn more accurately than with a single decision tree?</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <div class="card wide">
+      <h2>The business question</h2>
+      <p>Can we predict customer churn more accurately than with a single decision tree?</p>
+    </div>
+
+    <div class="card">
+      <h2>What I did</h2>
+      <p>I trained a random forest: hundreds of decision trees that each vote, and the majority wins.</p>
+    </div>
+
+    <div class="card">
+      <h2>What I found</h2>
+      <p>The forest was more accurate on new customers than one tree, because the trees' mistakes cancel out.</p>
+    </div>
+
+    <div class="card">
+      <h2>Why it matters</h2>
+      <p>Better predictions mean the company calls the right customers and wastes less money.</p>
+    </div>
+
+    <div class="card">
+      <h2>Tools</h2>
+      <div class="tags">
+        <span class="tag">Python</span><span class="tag">scikit-learn</span><span class="tag">RandomForestClassifier</span>
+      </div>
+    </div>
+  </div>
+
+  <p class="bottom"><a href="../index.html">← Back to my portfolio</a></p>
+</main>
+
+<footer>© 2026 Christian Palmer</footer>
+
+</body>
+</html>
